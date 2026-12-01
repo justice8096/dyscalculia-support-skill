@@ -18,7 +18,8 @@
     "build:n8n": "tsx build.ts --format n8n",
     "build:prompts": "tsx build.ts --format prompts",
     "build:cli": "tsx build.ts --format cli",
-    "build:root-canonical": "tsx build.ts --format root-canonical"
+    "build:root-canonical": "tsx build.ts --format root-canonical",
+    "build:directory": "tsx build-directory.ts"
   },
   "devDependencies": {
     "@types/node": "^20.10.0",

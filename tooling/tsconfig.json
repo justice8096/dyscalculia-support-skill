@@ -13,6 +13,6 @@
     "outDir": "./dist",
     "rootDir": "."
   },
-  "include": ["source/**/*", "build.ts"],
+  "include": ["source/**/*", "build.ts", "build-directory.ts"],
   "exclude": ["node_modules", "dist"]
 }

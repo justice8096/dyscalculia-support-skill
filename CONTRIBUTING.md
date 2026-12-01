@@ -31,6 +31,17 @@ All content lives in `source/`. The build system (`tooling/build.ts`, run from t
 - `source/skills/*.md` — Skill content (one file per skill)
 - `source/commands/*.md` — Command content (one file per command)
 - `source/templates/*.md` — Document templates
+- `source/directory.json` — What goes into the Anthropic directory edition
+
+## Anthropic Directory Edition
+
+The repository root is the generic source and holds tooling, tests and audit output. The Anthropic plugin directory accepts only Markdown, text, JSON, YAML and image files from a publisher that is not a Verified organization, so the root is not what gets submitted.
+
+`npm run build:directory` (from `tooling/`) copies the plugin's own files into `dist/directory/`, trims the README, and gates the result: allowed file types only, no shebang, no install or launcher commands, size and count limits, manifest and front matter checks, and links that stay inside the folder. A finding fails the build. CI runs the same gate on every push.
+
+Pushing a version tag runs `.github/workflows/publish-directory.yml`, which commits that folder to the `directory` branch. The plugin directory follows that branch.
+
+When the directory changes its rules, edit the lists at the top of `tooling/build-directory.ts`. When the README gains or loses a section, edit `source/directory.json`.
 
 ### Build outputs
 

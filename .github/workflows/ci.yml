@@ -42,6 +42,9 @@ jobs:
       - name: Run integration tests
         run: npx tsx test-build.ts --verbose
 
+      - name: Build and gate the directory edition
+        run: npx tsx build-directory.ts
+
       - name: Security audit
         run: npm audit --audit-level=high
 

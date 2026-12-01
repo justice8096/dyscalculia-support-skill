@@ -1,0 +1,32 @@
+{
+  "include": [
+    ".claude-plugin/icon.png",
+    "skills",
+    "commands",
+    "templates",
+    "LICENSE"
+  ],
+  "manifest": {
+    "from": ".claude-plugin/plugin.json",
+    "dropKeys": ["$schema"]
+  },
+  "readme": {
+    "from": "README.md",
+    "dropSections": [
+      "Install via Claude Code",
+      "Quick Start (development)",
+      "Platform Support",
+      "Project Structure",
+      "Contributing"
+    ],
+    "dropLinePatterns": [
+      "^\\[!\\[",
+      "^> \\*\\*AI-Assisted Development\\*\\*"
+    ],
+    "append": [
+      "## Other editions",
+      "",
+      "This is the Anthropic directory edition. It holds the skills, commands and templates only. The source, the build tooling, and the MCP server, OpenAI, n8n, prompt-library and CLI editions are in the project repository: https://github.com/justice8096/dyscalculia-support-skill"
+    ]
+  }
+}
