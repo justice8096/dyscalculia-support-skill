@@ -21,6 +21,9 @@ All four drivers affect admissibility / persuasive weight of downstream artifact
 - 18 broken characters in the content-accessibility-check command and in the gap-analysis, remediation-strategies and standards-compliance skills are restored. Most were dashes. The currency example in the Contextual Labels check now reads $42.
 - Every skill and command description in the YAML front matter is now double-quoted. Six of them held a colon followed by a space, which a strict YAML parser rejects.
 
+### Security `[defect]`
+- zod moves from 3.x to ^4.6.7 in the build tooling and in the generated MCP server package, for advisory GHSA-mrhx-c7xc-m3w5 (memory exhaustion on oversized constrained collections). No 3.x release has the fix.
+
 ### Added `[structural]`
 - README: a Data and Privacy section and a Professional Review section.
 - Directory gate: fails on an unquoted front matter description that holds a colon or a hash.

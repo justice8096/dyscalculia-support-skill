@@ -785,7 +785,7 @@ function generateMcpPackageJson(manifest: Manifest): void {
     },
     dependencies: {
       "@modelcontextprotocol/sdk": "^1.6.0",
-      zod: "^3.22.4",
+      zod: "^4.6.7",
     },
     devDependencies: {
       "@types/node": "^20.10.0",
