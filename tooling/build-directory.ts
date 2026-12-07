@@ -70,6 +70,33 @@ const MAX_TEXT_BYTES = 256 * 1024;
 const MAX_ANY_BYTES = 5 * 1024 * 1024;
 const MIN_README_WORDS = 40;
 const FORBIDDEN_MANIFEST_KEYS = ["hooks", "mcpServers", "lspServers"];
+// The directory accepts only these pre-approved tools from a publisher that
+// is not a Verified organization. Anything else refuses the version.
+const DIRECTORY_TOOLS = ["Read", "Grep", "Glob", "LS"];
+const TOOLS_LINE = /^(allowed-tools|allowedTools):[ \t]*(.*)$/m;
+
+function parseToolList(value: string): string[] | null {
+  const v = value.trim();
+  if (v === "") return null; // a block list on the next lines, not supported here
+  const inner = v.startsWith("[") && v.endsWith("]") ? v.slice(1, -1) : v;
+  return inner.split(",").map((s) => s.trim().replace(/^["']|["']$/g, "")).filter(Boolean);
+}
+
+/** Cuts a command or skill's pre-approved tool list down to what the directory accepts. */
+function limitAllowedTools(file: string, text: string): string {
+  const front = /^---\n([\s\S]*?)\n---(\n|$)/.exec(text);
+  if (!front) return text;
+  const line = TOOLS_LINE.exec(front[1]);
+  if (!line) return text;
+  const tools = parseToolList(line[2]);
+  if (tools === null) fail(file + ": allowed-tools must be an inline list, for example [Read, Grep]");
+  const kept = tools.filter((tool) => DIRECTORY_TOOLS.includes(tool));
+  const replacement = kept.length > 0 ? line[1] + ": [" + kept.join(", ") + "]" : null;
+  const newFront = replacement === null
+    ? front[1].split("\n").filter((l) => !TOOLS_LINE.test(l)).join("\n")
+    : front[1].replace(TOOLS_LINE, () => replacement);
+  return "---\n" + newFront + "\n---" + front[2] + text.slice(front[0].length);
+}
 
 const TEXT_PATTERNS: Array<{ label: string; re: RegExp }> = [
   { label: "package launcher", re: /\b(npx|bunx|pnpm\s+dlx|yarn\s+dlx|uvx|pipx\s+run|uv\s+run)\b/ },
@@ -210,7 +237,8 @@ function copyInto(out: string, rel: string): void {
     const ext = extname(file).toLowerCase();
     if (TEXT_EXT.includes(ext)) {
       // One line-ending style, so the output is the same on every machine.
-      writeFileSync(target, readFileSync(join(ROOT, file), "utf8").replace(/\r\n/g, "\n"));
+      const text = readFileSync(join(ROOT, file), "utf8").replace(/\r\n/g, "\n");
+      writeFileSync(target, ext === ".md" ? limitAllowedTools(file, text) : text);
     } else {
       copyFileSync(join(ROOT, file), target);
     }
@@ -352,6 +380,16 @@ function gate(dir: string, expectVersion: string | null): string[] {
           add(file, "front matter description is a list, it must be one text value");
         } else if (!/^["']/.test(desc[1].trim()) && /: |:$| #/.test(desc[1])) {
           add(file, "front matter description has a colon or a hash and is not quoted, a strict YAML parser rejects it");
+        }
+        const toolsLine = TOOLS_LINE.exec(front[1]);
+        if (toolsLine) {
+          const tools = parseToolList(toolsLine[2]);
+          if (tools === null) {
+            add(file, "allowed-tools is not an inline list");
+          } else {
+            const extra = tools.filter((tool) => !DIRECTORY_TOOLS.includes(tool));
+            if (extra.length > 0) add(file, "allowed-tools lists " + extra.join(", ") + "; the directory accepts only " + DIRECTORY_TOOLS.join(", "));
+          }
         }
       }
     }

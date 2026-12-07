@@ -15,6 +15,11 @@ All four drivers affect admissibility / persuasive weight of downstream artifact
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-12-07
+
+### Fixed `[defect]`
+- Directory edition: the plugin directory refused 1.5.0 because the commands pre-approved Write and Edit. The directory build now cuts each `allowed-tools` list to Read, Grep, Glob and LS, and the gate fails on any other entry. The full edition in this repository is unchanged. In the directory edition Claude asks for permission before it writes a file.
+
 ## [1.5.0] - 2026-12-07
 
 First dyscalculia-specific research refresh.
