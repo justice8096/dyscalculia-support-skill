@@ -51,3 +51,5 @@ Everything this plugin produces is a draft. A qualified professional must review
 ## Other editions
 
 This is the Anthropic directory edition. It holds the skills, commands and templates only. The source, the build tooling, and the MCP server, OpenAI, n8n, prompt-library and CLI editions are in the project repository: https://github.com/justice8096/dyscalculia-support-skill
+
+In this edition the commands pre-approve reading tools only. Claude asks for your permission before it writes an audit report, a plan or a document to a file.

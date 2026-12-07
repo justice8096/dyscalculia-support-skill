@@ -1,7 +1,7 @@
 ---
 description: "Create a CRA-based math remediation plan customized by student name, focus area, intensity level, anxiety profile, and locale. US: TouchMath/Number Worlds/Stern/Singapore Math adaptations. France: Bilan orthophonique-linked intervention with attention to French number-word irregularities (soixante-dix/quatre-vingts) and orthophoniste-classroom coordination. Spain: PROCALCULO + Spanish transparent base-10 fluency emphasis; regletas Cuisenaire / ábacos as CRA manipulatives."
 argument-hint: <student-name> [--duration <weeks>] [--focus <domain>] [--intensity <freq>] [--anxiety <level>]
-allowed-tools: [Read, Write, Edit]
+allowed-tools: [Read]
 ---
 # /remediation-plan
 
