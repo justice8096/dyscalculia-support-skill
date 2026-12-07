@@ -1,6 +1,6 @@
 {
   "name": "dyscalculia-support-skill",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "description": "Multi-format dyscalculia support system for CRA methodology, standards compliance, and IEP generation",
   "author": "Justice",
   "license": "CC0-1.0",
@@ -18,13 +18,14 @@
     "build:n8n": "tsx build.ts --format n8n",
     "build:prompts": "tsx build.ts --format prompts",
     "build:cli": "tsx build.ts --format cli",
-    "build:root-canonical": "tsx build.ts --format root-canonical"
+    "build:root-canonical": "tsx build.ts --format root-canonical",
+    "build:directory": "tsx build-directory.ts"
   },
   "devDependencies": {
     "@types/node": "^20.10.0",
-    "typescript": "^5.3.3",
     "tsx": "^4.7.0",
-    "zod": "^3.22.4"
+    "typescript": "^5.3.3",
+    "zod": "^4.6.7"
   },
   "keywords": [
     "dyscalculia",

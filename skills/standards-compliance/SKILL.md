@@ -1,6 +1,6 @@
 ---
 name: standards-compliance
-description: Audit educational content against NCTM Principles & Standards, IDEA and Section 504 requirements (US), Loi 2005-102 / PAP / PPS / session-2026 exam circulaires (circulaire du 14 mars 2022 as amended 17 juillet 2025; circulaire du 6 février 2023 for the calculatrice provision) (France), LOE/LOMLOE / ACNEAE / DEA / ACNS (Spain), and ADA Title I / RQTH / RDL 1/2013 (workplace layer across jurisdictions). Identifies gaps in universal design principles and provides locale-aware compliance recommendations.
+description: "Audit educational content against NCTM Principles & Standards, IDEA and Section 504 requirements (US), Loi 2005-102 / PAP / PPS / session-2026 exam circulaires (circulaire du 14 mars 2022 as amended 17 juillet 2025; circulaire du 6 février 2023 for the calculatrice provision) (France), LOE/LOMLOE / ACNEAE / DEA / ACNS (Spain), and ADA Title I / RQTH / RDL 1/2013 (workplace layer across jurisdictions). Identifies gaps in universal design principles and provides locale-aware compliance recommendations."
 ---
 # Dyscalculia Standards Compliance
 
@@ -507,7 +507,7 @@ Use this checklist to audit instructional programs, tools, and services for dysc
 - [ ] Math anxiety addressed through environmental and instructional supports
 - [ ] Pacing flexible based on mastery, not grade level
 - [ ] Evidence-based programs used (TouchMath, Number Worlds, Stern, Singapore Math adaptations, Strategic Math)
-- [ ] Data visualizations use bar charts instead of pie charts for comparisons (pie charts require angle/proportion estimation � a core dyscalculia deficit)
+- [ ] Data visualizations use bar charts instead of pie charts for comparisons (pie charts require angle/proportion estimation — a core dyscalculia deficit)
 - [ ] All charts include text summaries, direct data labels, and no 3D effects
 - [ ] Charts limited to 3-5 data series; linear representations (number lines, box plots) preferred over radial/circular
 - [ ] Numerical values accompanied by plain-language textual alternatives where possible (W3C COGA: "content usable without understanding math concepts")

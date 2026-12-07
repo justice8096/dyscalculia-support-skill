@@ -1,6 +1,6 @@
 ---
 name: document-generation
-description: Create compliant accommodation documents with specific, measurable goals aligned to mathematics standards across three jurisdictions: US IEP/504 plans, French PAP (Circulaire 2015-016) / PPS dossier / demande aménagements d'examens / RQTH application, Spanish ACNS / Informe Psicopedagógico / PAU adaptation request under Real Decreto 534/2024 (formerly EBAU) / workplace accommodation request (RDL 1/2013; Orden PJC/804/2025 for public-employment exams).
+description: "Create compliant accommodation documents with specific, measurable goals aligned to mathematics standards across three jurisdictions: US IEP/504 plans, French PAP (Circulaire 2015-016) / PPS dossier / demande aménagements d'examens / RQTH application, Spanish ACNS / Informe Psicopedagógico / PAU adaptation request under Real Decreto 534/2024 (formerly EBAU) / workplace accommodation request (RDL 1/2013; Orden PJC/804/2025 for public-employment exams)."
 ---
 # Dyscalculia Document Generation
 
