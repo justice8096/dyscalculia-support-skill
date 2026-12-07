@@ -105,7 +105,9 @@ Number sense is the prerequisite to all mathematics. Dyscalculia interventions m
 
 ## Kosc's Six Subtypes and Targeted Remediation
 
-Kosc's classification identifies distinct dyscalculia profiles requiring different intervention emphases:
+> **Evidence note (2026-12)**: Treat these six labels as descriptive vocabulary, not as diagnostic categories. A data-driven study of 1,015 children (Kißler & Kuhn, 2025) found no stable qualitative subtypes. Groups differed mainly in severity, and the line between dyscalculic and non-dyscalculic children was fluid and moved with the cutoff used. Record a **severity level** and a **functional profile** first: a plain-language list of what the person can and cannot do. Add a Kosc label only when it helps describe that profile.
+
+Kosc's classification offers descriptive profiles that can suggest different intervention emphases:
 
 ### 1. Verbal Dyscalculia
 - **Deficit**: Number naming, counting sequences, number fact retrieval
@@ -147,6 +149,8 @@ Kosc's classification identifies distinct dyscalculia profiles requiring differe
 
 Math anxiety significantly impairs performance and must be integrated into remediation:
 
+> **Evidence note (2026-12)**: Treat math anxiety as its own target with its own goal and measure. In adolescents and young adults with dyscalculia, anxiety was about three times higher than in controls and was unrelated to IQ, math performance or working memory. Twelve one-to-one sessions with manipulatives did not lower it significantly (Hajdaraj et al., 2026). Do not assume anxiety falls as skill rises.
+
 ### Mechanisms
 - **Performance Deficit**: Anxiety impairs working memory, reducing capacity for problem solving
 - **Avoidance**: Students avoid math, reducing practice and deepening deficits
@@ -170,12 +174,20 @@ Math anxiety significantly impairs performance and must be integrated into remed
 - **Magnitude comparison**: Responds to number line training and anchored estimation
 - **Counting principles**: Procedural knowledge can be strengthened through CRA
 - **Strategy use**: Metacognitive awareness of when/how to apply strategies
+- **Self-monitoring**: Checking an answer, noticing an error and slowing down on hard items. Children with math learning difficulty adjusted less after errors on number symbols than typical peers (Chang et al., 2026; Lasnick et al., 2026). Teach it directly: estimate first, check against the estimate, say what changed after an error. This rests on child studies; treat it as promising, not proven, for adults
 
 ### Bypass Targets (Persistent Deficits Requiring Permanent Accommodation)
 - **Automatic fact retrieval**: Many dyscalculic individuals never achieve automatic recall of multiplication tables or addition facts — reference charts and calculators should be permanent tools, not crutches to be withdrawn
 - **Multi-step mental arithmetic**: Working memory limitations make complex mental computation unreliable — written/visual intermediate steps should always be available
 - **Time estimation**: Difficulty with temporal magnitude is often persistent — visual timers, relative time displays, and calendar scaffolds should be standard
 - **Rapid number comparison**: Speed of magnitude judgment may not normalize — untimed environments should be the default, not an accommodation
+- **Recalling numeric codes** (adults and students): Holding a PIN or a one-time code in memory is unreliable. Use passkeys, a hardware key, a password manager, autofill or push approval. Never require a code to be recalled or retyped
+- **Copying numbers from columns**: Digits can be transposed when numbers are stacked in columns. Copy instead of retyping, and have the tool read the number back or run a second check
+- **Choosing by position**: Picking the item to the left, right, above or below another is error-prone. Select by name or search, and confirm the picked item by its name
+
+> **Evidence level for the three items above**: practice-based. They come from an adult user's reported profile, supported by studies that rate remembering number sequences as hard for adults with dyscalculia (Hajdaraj et al., 2026) and that find transcoding to be the main variable separating groups (Kißler & Kuhn, 2025). They have not been tested in a trial.
+
+> **Why a rare slip matters**: At about 1 slip in 50 numbers, a table of 30 numbers has roughly a 1 in 2 chance of holding at least one error. A person can only count the slips they noticed, so the true rate may be higher.
 
 ### Integration Principle
 Every remediation plan should explicitly identify which skills are remediation targets (expected to improve) and which are bypass targets (expected to require permanent accommodation). Treating all deficits as remediable sets students up for failure when persistent processing differences don't respond to instruction.
@@ -393,6 +405,7 @@ When generating a remediation plan for a Spanish student:
 - Celebrate effort and strategy development, not just correct answers
 
 ### Consider Comorbid Conditions
+- **Screen, do not assume**: A child with ADHD, dyslexia or dyscalculia is about 2 to 3 times more likely to have a second of these conditions, yet about 3 in 4 affected children have only one. The overlap comes from shared genetic risk, not from one condition causing another (van Bergen et al., 2025). Give each condition its own goals and supports. Support for one is not a remedy for another
 - **Dyslexia + Dyscalculia**: May have difficulty with verbal counting sequences or reading numerals; emphasize multisensory input
 - **ADHD + Dyscalculia**: Shorter tasks, frequent breaks, movement-based activities, external supports for organization
 - **Dyscalculia + Dysgraphia**: Accommodate writing demands; consider verbal response or typed output
@@ -413,6 +426,20 @@ Research supports CRA methodology and multisensory instruction for dyscalculia r
 - **Math Anxiety**: Ashcraft & Krause (2007); Hopko et al. (2003)
 - **Strategic Instruction**: Swanson & Jerman (2006)
 - **Multisensory Learning**: Orton-Gillingham principles adapted for mathematics
+
+### Recent Evidence (added 2026-12)
+
+- **Subtypes and cutoffs**: Kißler & Kuhn, 2025. https://doi.org/10.3389/fpsyg.2025.1590581
+- **Performance monitoring**: Chang et al. (2026), https://doi.org/10.1523/jneurosci.2385-24.2025; Lasnick et al. (2026), https://doi.org/10.1523/jneurosci.2200-25.2026
+- **Comorbidity**: van Bergen et al. (2025). https://doi.org/10.1177/09567976241293999
+- **Math anxiety and everyday life in adolescents and young adults**: Hajdaraj et al. (2026). https://doi.org/10.3390/educsci16111978
+- **Digital tools**: Akther, Powell & Lariviere (2025), https://doi.org/10.1177/09388982251321538; Hornos-Arias, Grau & Serra-Grabulosa (2025), https://doi.org/10.3390/info16090787. Game-based counting programs without instructional strategies showed no significant effect in preschoolers. A game alone is not an intervention: look for modelling, guided practice, feedback and multiple representations
+- **Overall intervention effect**: Mehari & Zeleke (2025), https://doi.org/10.2478/rjap-2025-0008. After the authors' own correction for publication bias the pooled benefit is moderate: about 7 in 10 children who got help did better than the typical child who did not. The review excluded children with comorbid conditions, pooled weak designs with strong ones, and found no method that did better than the rest. Do not use it to rank methods
+- **Practice guide**: What Works Clearinghouse (2021), *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades* (WWC 2021006). Its recommendations cover systematic instruction, mathematical language, concrete and semi-concrete representations, number lines, word problems and timed activities
+
+**Position on timed practice**: Assessment stays untimed by default. Short timed practice to build fluency, as the 2021 practice guide recommends, is used only where math anxiety is low and the student agrees.
+
+**Evidence limit for adults**: Almost all of this evidence is about children. The oldest sample cited here stops at age 27. Guidance in this skill for adults, the workplace and retirement is extrapolated from child and young-adult studies. Say so when it is used.
 
 ## Quick Reference: CRA Progression Checklist
 

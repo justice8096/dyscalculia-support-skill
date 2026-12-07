@@ -24,7 +24,7 @@ Generate a comprehensive, legally-compliant, math-focused IEP from student profi
 ## Optional Flags
 
 ### --subtype
-Kosc's six dyscalculia subtypes (determines intervention focus):
+Optional descriptive label from Kosc's six subtypes. It does not set the plan on its own. The plan is built from the severity level and the functional profile in the evaluation data, because a large data-driven study found no stable subtypes (Kißler & Kuhn, 2025):
 - `verbal`: Difficulty with number naming, counting sequences, fact retrieval
 - `practognostic`: Spatial arrangement deficits, finger gnosia issues
 - `lexical`: Difficulty reading/recognizing numerals and symbols
@@ -40,7 +40,7 @@ Math anxiety severity level (influences accommodation and instructional emphasis
 - `high`: Significant anxiety; marked avoidance; shutdown behaviors; major barrier to performance
 
 ### --comorbidities
-Co-occurring conditions (determines accommodation and multisensory emphasis):
+Co-occurring conditions (determines accommodation and multisensory emphasis). Each listed condition gets its own goals and supports; support for one is not assumed to help another (van Bergen et al., 2025):
 - `dyslexia`: Affects number naming, numeral recognition
 - `adhd`: Affects working memory, attention; requires shorter tasks, movement breaks
 - `dysgraphia`: Affects number formation, showing work; requires alternative response formats
@@ -165,6 +165,8 @@ Co-occurring conditions (determines accommodation and multisensory emphasis):
 - Does NOT change expectation for accuracy or complexity
 
 ### Math Anxiety Accommodation
+Write a separate math anxiety goal with its own measure when anxiety is moderate or high. Anxiety does not reliably fall as skill rises (Hajdaraj et al., 2026).
+
 - Untimed practice and formative assessment during instruction
 - Separate testing location (reduces anxiety from peer observation)
 - Private feedback (reduces embarrassment)

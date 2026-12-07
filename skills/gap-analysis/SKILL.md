@@ -6,7 +6,7 @@ description: "Analyze student mathematical understanding across number sense dom
 
 Systematic identification of critical gaps in dyscalculia support across tools, instruction, assessment, and technology.
 
-> **Framing Note**: This analysis treats dyscalculia as a neurodevelopmental cognitive disorder — a persistent difference in numerical processing architecture (Butterworth core deficit theory; Menon et al. 2025) — not merely a learning disability that resolves with sufficient instruction. Gaps are evaluated against both the legal/educational framework (IDEA, Section 504) and the cognitive neuroscience evidence. The most critical gaps are those where current practice assumes the deficit is temporary and remediable, when the evidence shows it is persistent and requires lifelong accommodation alongside targeted remediation.
+> **Framing Note**: This analysis treats dyscalculia as a neurodevelopmental cognitive disorder — a persistent difference in numerical processing architecture (Butterworth core deficit theory, extended by Chang et al. 2026 and Lasnick et al. 2026, who add differences in performance monitoring to the quantity-representation account) — not merely a learning disability that resolves with sufficient instruction. Gaps are evaluated against both the legal/educational framework (IDEA, Section 504) and the cognitive neuroscience evidence. The most critical gaps are those where current practice assumes the deficit is temporary and remediable, when the evidence shows it is persistent and requires lifelong accommodation alongside targeted remediation.
 
 ## The Eight Critical Gaps
 
@@ -423,6 +423,7 @@ Use this checklist to evaluate any math instructional content, tool, or program 
 - [ ] If combined with dysgraphia: Verbal response and gesture options; typed output accepted
 - [ ] If combined with spatial deficits: Enhanced visual clarity; structured place value models
 - [ ] Screening/monitoring for comorbid conditions built into program
+- [ ] Each co-occurring condition has its own goals and supports; support for one is not assumed to help another (van Bergen et al., 2025)
 
 ### Professional Support and Training
 - [ ] Teacher guidance on dyscalculia characteristics and needs provided

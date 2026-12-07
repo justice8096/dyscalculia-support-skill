@@ -15,6 +15,25 @@ All four drivers affect admissibility / persuasive weight of downstream artifact
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-07
+
+First dyscalculia-specific research refresh.
+
+### Changed `[authority]`
+- Kosc's six subtypes are now an optional descriptive label. Severity level and a functional profile come first (Kißler & Kuhn, 2025). Affects generate-iep, the IEP template, remediation-strategies, dyscalculia-audit and the manifest.
+- Core-deficit framing is now multi-component: performance monitoring is added to quantity representation (Chang et al., 2026; Lasnick et al., 2026).
+- Comorbidity: screen for each condition and plan each separately (van Bergen et al., 2025).
+- Math anxiety is its own target with its own goal and measure (Hajdaraj et al., 2026).
+
+### Added `[authority]`
+- Self-monitoring strand in remediation-strategies and remediation-plan.
+- Recent Evidence list, the 2021 What Works Clearinghouse practice guide, a stated position on timed practice, and an evidence limit for adults.
+- Adult and Workplace Evidence Note in standards-compliance, leading with the everyday tasks rated hardest.
+
+### Added `[structural]`
+- content-accessibility-check: four digital dimensions, 16 to 19 (explicit instruction in digital tools; numeric codes and sequences, aligned to WCAG 2.2 3.3.8; selection by name; numbers in columns). The scale is now 0 to 57 with N/A scaling.
+- dyscalculia-audit and the standards-compliance checklist apply the same four checks. Three of them are labelled practice-based.
+
 ## [1.4.4] - 2026-12-07
 
 ### Fixed `[defect]`
