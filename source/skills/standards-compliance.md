@@ -2,6 +2,12 @@
 
 > **Clinical Framing**: This skill uses a dual-framing approach. For IDEA/Section 504 legal compliance, dyscalculia is classified as a Specific Learning Disorder with impairment in mathematics (DSM-5-TR, coded F81.2 in ICD-10-CM; the retired ICD-9-CM code 315.1 still appears on older evaluations) or Developmental Learning Disorder with impairment in mathematics (ICD-11 6A03.2). However, the neuroscience evidence (Butterworth, Dehaene, Menon et al.) establishes dyscalculia as a **neurodevelopmental cognitive disorder** — a brain-based difference in numerical processing architecture centered on the intraparietal sulcus (IPS) and associated networks. This distinction matters: accommodations should compensate for a persistent cognitive processing difference, not merely scaffold a temporary learning gap.
 
+> **Evidence update (2026-12)**: Three points refine the framing above.
+>
+> 1. **Multi-component difference.** Alongside quantity representation, children with math learning difficulty differ in how they monitor and adjust their own performance (Chang et al., 2026; Lasnick et al., 2026).
+> 2. **No fixed subtypes.** A data-driven study of 1,015 children found groups that differed mainly in severity (Kißler & Kuhn, 2025). The boundary was fluid and moved with the cutoff used. Record severity and a functional profile. Cutoffs are conventions.
+> 3. **Thin adult evidence.** Almost all evidence is about children. The oldest sample cited in this skill stops at age 27. Adult and workplace guidance here is extrapolated. Label it as such.
+
 Standards compliance framework for dyscalculia identification, intervention, and accommodation across three jurisdictions:
 
 - **United States** — IDEA (K-12), Section 504 (K-12 + higher ed), ADA Title I (workplace), NCTM mathematics standards, CEC professional standards.
@@ -387,6 +393,28 @@ Spanish universities operate **oficinas de atención a la diversidad** (or **ser
 | Special Education Teacher | Maestro/a de PT | Direct support specialist |
 | EEOC | Inspección de Trabajo / Tribunales de lo Social | Different enforcement body |
 
+## Adult and Workplace Evidence Note
+
+Guidance for adults is extrapolated from child and young-adult studies. State this in any adult-facing document.
+
+In the one adult-leaning study cited here (ages 14 to 27; Hajdaraj et al., 2026), the everyday tasks rated hardest were:
+
+- Working out a discount
+- Converting units
+- Estimating lengths, heights and distances
+- Splitting expenses
+- Converting currency
+
+Budgeting and time management were rated least hard.
+
+Lead an adult or workplace accommodation request with the hardest tasks. Then add the three number-handling supports:
+
+- No recalled or retyped codes
+- Selection by name
+- Copy with read-back for numbers in columns
+
+Ask the person which tasks are hard for them. A study average is not a profile.
+
 ## NCTM Standards
 
 The National Council of Teachers of Mathematics outlines content and process standards essential for all students, with remediation emphasis on foundational standards.
@@ -542,6 +570,13 @@ Use this checklist to audit instructional programs, tools, and services for dysc
 - [ ] Working memory demands explicitly managed: external supports (written steps, visible intermediates, scratch space) provided as standard practice
 - [ ] Accommodations designed as lifelong supports reflecting persistent cognitive architecture difference, not time-limited remedial aids
 - [ ] Cognitive load per task quantified and kept within dyscalculia-appropriate limits (max 2-3 novel elements simultaneously)
+
+### Digital Access for Number Handling (Students and Adults)
+- [ ] No step requires recalling or retyping a numeric code; passkeys, a hardware key, a password manager, autofill or push approval are accepted (WCAG 2.2, 3.3.8 Accessible Authentication)
+- [ ] No selection depends on position alone; the picked item is confirmed by its name, and select by name or search is available
+- [ ] Numbers shown in columns can be copied instead of retyped, with read-back or a second, independent check
+- [ ] Any digital intervention tool contains explicit instruction (modeling, guided practice, corrective feedback), not play alone (Akther et al., 2025)
+- [ ] Findings from the first three checks are labeled practice-based: they rest on an adult user's reported profile and supporting studies, not on a trial
 
 ### French Compliance Audit Checklist (Locale: fr)
 

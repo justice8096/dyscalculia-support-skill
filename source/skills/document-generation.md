@@ -82,6 +82,11 @@ Templates and guidance for generating essential documents: IEPs, Section 504 Pla
 
 ---
 
+**Severity and Functional Profile** (complete before any subtype label)
+- Severity: [Mild / Moderate / Severe, with the measure and the cutoff used; cutoffs are conventions]
+- Functional profile: [Plain-language list of what the student can and cannot do, for example: transposes digits when copying from columns; cannot hold a 6-digit code in memory]
+- Kosc label (optional, descriptive only): [Label, if it helps describe the profile]
+
 ### ANNUAL GOALS — MATHEMATICS (IEP Year)
 
 **Goal 1: Number Sense Foundation**

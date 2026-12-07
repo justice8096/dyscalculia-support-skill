@@ -37,11 +37,25 @@ The audit evaluates across these domains. **Locale-specific accents** noted per 
   - locale=us: IEP/504 compliance with IDEA + Section 504; accommodation-fidelity findings rated HIGH or above after A.J.T. v. Osseo (2025); ADA Title II web rule (WCAG 2.1 AA, 26 April 2027 / 2028) for digital math content; clinical coding DSM-5-TR / ICD-10-CM F81.2 (flag 315.1 presented as current)
   - locale=fr: PAP compliance with Circulaire 2015-016 template; PPS via MDPH where severe; aménagements d'examens on the session-2026 forms (circulaire du 17 juillet 2025; procédure simplifiée vs complète) with **calculatrice simple non programmable across all papers** (circulaire du 6 février 2023) as headline accommodation
   - locale=es: ACNS pathway (NOT Dictamen/ACS unless comorbid NEE — common compliance error); Informe Psicopedagógico completeness
-- **Instructional Methodology** (15% weight): Evidence-based practices, manipulative implementation, anxiety management, Kosc subtype consideration
+- **Instructional Methodology** (15% weight): Evidence-based practices and manipulative implementation, plus:
+  - Math anxiety handled as its own target, with its own goal and measure
+  - Severity level and functional profile recorded; a Kosc label is optional and descriptive
+  - Explicit instruction inside any digital tool
 - **Progress Monitoring** (10% weight): Data collection frequency, multiple measures, decision rules, intervention adjustment
 - **Ethical Standards & Training** (10% weight): Non-discrimination, confidentiality, professional development, family collaboration; **locale-specific**: FR — CAPPEI for specialized roles, formation continue for general staff; ES — LOMLOE Art. 102 *formación permanente del profesorado* requirements; US — state certification + IDEA-mandated personnel preparation
 
 **FR/ES audits include US crosswalk references** so readers familiar with US legal framework can compare.
+
+**Digital access checks (all locales)**: When the audited program includes a digital tool or digital content, the audit applies four checks from `/content-accessibility-check` (dimensions 16 to 19):
+
+- **Explicit instruction**: a game or app contains modeling, guided practice and corrective feedback, not play alone
+- **Numeric codes**: no step requires recalling or retyping a PIN or a one-time code (WCAG 2.2, 3.3.8 Accessible Authentication)
+- **Selection by name**: no selection depends on position alone, and the picked item is confirmed by name
+- **Numbers in columns**: numbers can be copied instead of retyped, with read-back or a second check
+
+Rate a failed numeric-code or column check HIGH when the tool is used for sign-in, money or records. The last three checks are practice-based, not trial-based; say so in the finding.
+
+**Evidence limit for adults**: Guidance for adults and the workplace is extrapolated from child and young-adult studies. State this in any audit of an adult-facing program.
 
 ## Report Contents
 

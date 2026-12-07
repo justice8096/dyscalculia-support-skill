@@ -297,7 +297,9 @@ Audit thoroughness (default: standard):
 
 ### 15. Cognitive Processing Accommodation
 
-This dimension treats dyscalculia as a neurodevelopmental cognitive disorder (Butterworth core deficit theory; Menon et al. 2025) — a brain-based difference in numerical processing architecture — rather than a failure to learn. Accommodations should compensate for the cognitive bottleneck, not just re-teach content.
+This dimension treats dyscalculia as a neurodevelopmental cognitive disorder (Butterworth core deficit theory; Chang et al. 2026; Lasnick et al. 2026) — a brain-based difference in numerical processing architecture — rather than a failure to learn. Accommodations should compensate for the cognitive bottleneck, not just re-teach content.
+
+> **Evidence update (2026-12)**: The difference is multi-component. Alongside quantity representation, children with math learning difficulty differ in how they monitor and adjust their own performance.
 
 **Criteria**:
 - [ ] **Bypass Strategies Available**: Content provides cognitive bypass tools (calculators, reference charts, lookup tables) alongside remediation — acknowledging that some processing deficits are persistent, not remediable through practice alone
@@ -314,6 +316,84 @@ This dimension treats dyscalculia as a neurodevelopmental cognitive disorder (Bu
 - 2 points: Good bypass strategy availability; most accommodations designed as permanent; cognitive load generally managed
 - 3 points: Full cognitive disorder model implemented — bypass and remediation balanced, processing separated from comprehension, accommodations permanent, cognitive load budgeted
 
+> **Dimensions 16 to 19 apply to digital content and tools only.** Mark a dimension N/A when it does not apply and leave it out.
+>
+> Report the score as points earned out of points possible. For example, with all four marked N/A the score is out of 45, not 57. No scaling arithmetic is needed.
+>
+> Dimensions 17 to 19 are practice-based: they come from an adult user's reported profile and supporting studies, not from a trial.
+
+### 16. Explicit Instruction in Digital Tools
+
+A game alone is not an intervention. Game-based counting programs without instructional strategies showed no significant effect in preschoolers (Akther et al., 2025). A review of 21 serious-game studies found the designs too weak to judge (Hornos-Arias et al., 2025).
+
+**Criteria**:
+- [ ] **Modeling**: The tool shows a worked example before asking for an answer
+- [ ] **Guided Practice**: Support is given during early attempts and reduced step by step
+- [ ] **Corrective Feedback**: Feedback explains the error and the next step, not only right or wrong
+- [ ] **Multiple Representations**: Concrete or virtual objects, pictures and symbols are linked
+- [ ] **Self-Monitoring Prompts**: The learner is asked to estimate first and to check the answer
+
+**Scoring**:
+- 0 points: Play only; no instructional strategy
+- 1 point: One or two strategies present, used inconsistently
+- 2 points: Most strategies present throughout
+- 3 points: All strategies present and tied to the learner's errors
+
+
+### 17. Numeric Codes and Sequences
+
+Holding a number sequence in memory is hard for many people with dyscalculia (Hajdaraj et al., 2026). This dimension aligns with WCAG 2.2 success criterion 3.3.8, Accessible Authentication.
+
+**Criteria**:
+- [ ] **No Recall Required**: No step requires remembering a PIN, a passcode or any number sequence
+- [ ] **No Retyping Required**: One-time codes can be pasted or autofilled; paste is never blocked
+- [ ] **Alternatives Offered**: Passkeys, a hardware key, a password manager or push approval are accepted
+- [ ] **Chunked Display**: Any code that must be read is shown in groups of 3 or 4 digits
+- [ ] **Forgiving Entry**: A mistyped code can be corrected without starting over or being locked out quickly
+
+**Scoring**:
+- 0 points: A numeric code must be recalled or retyped; paste blocked
+- 1 point: Paste allowed but no alternative to a typed code
+- 2 points: Alternatives offered for most steps
+- 3 points: No step depends on recalling or retyping a number
+
+
+### 18. Selection by Name, Not Position
+
+Choosing the item to the left, right, above or below another item is error-prone for some users with dyscalculia or spatial difficulties.
+
+**Criteria**:
+- [ ] **Named Targets**: Every selectable item has a visible name or label
+- [ ] **Select by Name or Search**: An item can be chosen by typing or searching, not only by its place in a grid
+- [ ] **Named Confirmation**: After a selection the tool shows the name of what was picked
+- [ ] **No Positional Instructions**: Instructions do not rely on left, right, above or below alone
+- [ ] **Easy Undo**: A wrong selection can be reversed in one step
+
+**Scoring**:
+- 0 points: Selection by position only; no confirmation
+- 1 point: Labels present but no confirmation or undo
+- 2 points: Named confirmation present; search partly available
+- 3 points: Select by name, named confirmation and one-step undo throughout
+
+
+### 19. Numbers in Columns
+
+Digits can be transposed when numbers are stacked in columns. Transcoding was the main variable separating groups in a large subtyping study (Kißler & Kuhn, 2025). At about 1 slip in 50 numbers, a table of 30 numbers has roughly a 1 in 2 chance of holding at least one error.
+
+**Criteria**:
+- [ ] **Copy, Not Retype**: Every number can be copied; no task requires retyping a number from a table
+- [ ] **Read-Back**: The tool can read a number back in words or speech, or echo it in chunked form
+- [ ] **Second Check**: Totals and transferred figures are verified by a second, independent calculation
+- [ ] **Row Tracking**: Row shading, a highlight or a reading guide keeps the eye on one row
+- [ ] **Labeled Values**: Each number keeps its label and unit when shown outside its table
+
+**Scoring**:
+- 0 points: Numbers must be retyped from columns; no check
+- 1 point: Copy possible but no read-back or check
+- 2 points: Copy and one of read-back or second check available
+- 3 points: Copy, read-back, second check and row tracking throughout
+
+
 ## Audit Report Template
 
 ### DYSCALCULIA-FRIENDLY CONTENT AUDIT
@@ -329,7 +409,7 @@ This dimension treats dyscalculia as a neurodevelopmental cognitive disorder (Bu
 [1-2 sentence overview of findings; overall compliance percentage]
 
 ### Overall Accessibility Score
-[Composite score across 15 dimensions; 0-45 scale where 45 = excellent dyscalculia-friendliness]
+[Points earned out of points possible, across up to 19 dimensions. The most possible is 57. Each dimension marked N/A lowers the points possible by 3. Example: 38 out of 45]
 
 ### Findings by Dimension
 
@@ -350,6 +430,10 @@ This dimension treats dyscalculia as a neurodevelopmental cognitive disorder (Bu
 | Rounding/Decimals | [0-3] | [Pass/Concern/Fail] | [Brief description] |
 | Percentage Alternatives | [0-3] |
 | Cognitive Processing | [0-3] | [Pass/Concern/Fail] | [Brief description] |
+| Explicit Instruction (digital) | [0-3 or N/A] | [Pass/Concern/Fail] | [Brief description] |
+| Numeric Codes and Sequences | [0-3 or N/A] | [Pass/Concern/Fail] | [Brief description] |
+| Selection by Name | [0-3 or N/A] | [Pass/Concern/Fail] | [Brief description] |
+| Numbers in Columns | [0-3 or N/A] | [Pass/Concern/Fail] | [Brief description] |
 
 ### Detailed Findings
 

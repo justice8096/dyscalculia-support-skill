@@ -299,6 +299,8 @@ Based on student profile, detailed guidance for:
 
 ### 13. Math Anxiety Management (Throughout All Phases)
 
+> Math anxiety is tracked as its own target, with its own goal and measure. Do not assume it falls as skill rises (Hajdaraj et al., 2026).
+
 **Environmental Supports**:
 - Private, low-distraction setting for instruction and assessment
 - Calm, encouraging tone; normalize struggle
@@ -322,6 +324,18 @@ Based on student profile, detailed guidance for:
 - Autonomy: Student decides pace and sequencing when possible
 - Relevance: Connect to student interests when possible
 - Competence: Ensure frequent success and skill development
+
+### 13a. Self-Monitoring Strand (Throughout All Phases)
+
+Children with math learning difficulty adjust less after errors on number symbols than typical peers (Chang et al., 2026; Lasnick et al., 2026). Teach checking directly in every phase:
+
+- **Estimate first**: The student says a rough answer before working the problem
+- **Check against the estimate**: The student compares the result with the estimate and says whether it makes sense
+- **Name the error**: After a mistake the student says what went wrong and what to do differently
+- **Slow down on hard items**: The student learns to spot a hard item and take more time on it
+- **Feedback on strategy**: The teacher's feedback addresses the strategy used, not only the answer
+
+Record one self-monitoring goal in the plan. The supporting studies are in children; treat the strand as promising, not proven, for adults.
 
 ### 14. Remediation Plan Summary
 
