@@ -19,7 +19,7 @@ Generate a comprehensive, legally-compliant, math-focused IEP from student profi
 ## Optional Flags
 
 ### --subtype
-Optional descriptive label from Kosc's six subtypes. It does not set the plan on its own. The plan is built from the severity level and the functional profile in the evaluation data, because a large data-driven study found no stable subtypes (Kißler & Kuhn, 2025):
+Optional descriptive label from Kosc's six subtypes. It does not set the plan on its own. The plan is built from the severity level and the functional profile in the evaluation data. A large data-driven study found no stable subtypes (Kißler & Kuhn, 2025). Labels:
 - `verbal`: Difficulty with number naming, counting sequences, fact retrieval
 - `practognostic`: Spatial arrangement deficits, finger gnosia issues
 - `lexical`: Difficulty reading/recognizing numerals and symbols

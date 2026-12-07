@@ -302,7 +302,9 @@ Audit thoroughness (default: standard):
 
 ### 15. Cognitive Processing Accommodation
 
-This dimension treats dyscalculia as a neurodevelopmental cognitive disorder (Butterworth core deficit theory, extended by Chang et al. 2026 and Lasnick et al. 2026, who add differences in performance monitoring to the quantity-representation account) — a brain-based difference in numerical processing architecture — rather than a failure to learn. Accommodations should compensate for the cognitive bottleneck, not just re-teach content.
+This dimension treats dyscalculia as a neurodevelopmental cognitive disorder (Butterworth core deficit theory; Chang et al. 2026; Lasnick et al. 2026) — a brain-based difference in numerical processing architecture — rather than a failure to learn. Accommodations should compensate for the cognitive bottleneck, not just re-teach content.
+
+> **Evidence update (2026-12)**: The difference is multi-component. Alongside quantity representation, children with math learning difficulty differ in how they monitor and adjust their own performance.
 
 **Criteria**:
 - [ ] **Bypass Strategies Available**: Content provides cognitive bypass tools (calculators, reference charts, lookup tables) alongside remediation — acknowledging that some processing deficits are persistent, not remediable through practice alone
@@ -319,14 +321,18 @@ This dimension treats dyscalculia as a neurodevelopmental cognitive disorder (Bu
 - 2 points: Good bypass strategy availability; most accommodations designed as permanent; cognitive load generally managed
 - 3 points: Full cognitive disorder model implemented — bypass and remediation balanced, processing separated from comprehension, accommodations permanent, cognitive load budgeted
 
-> **Dimensions 16 to 19 apply to digital content and tools only.** Mark a dimension N/A when it does not apply, leave it out of the total, and scale the total to the dimensions scored. Dimensions 17 to 19 are practice-based: they come from an adult user's reported profile and supporting studies, not from a trial.
+> **Dimensions 16 to 19 apply to digital content and tools only.** Mark a dimension N/A when it does not apply and leave it out.
+>
+> Report the score as points earned out of points possible. For example, with all four marked N/A the score is out of 45, not 57. No scaling arithmetic is needed.
+>
+> Dimensions 17 to 19 are practice-based: they come from an adult user's reported profile and supporting studies, not from a trial.
 
 ### 16. Explicit Instruction in Digital Tools
 
-A game alone is not an intervention. Game-based counting programs without instructional strategies showed no significant effect in preschoolers (Akther et al., 2025), and a review of 21 serious-game studies found the designs too weak to judge (Hornos-Arias et al., 2025).
+A game alone is not an intervention. Game-based counting programs without instructional strategies showed no significant effect in preschoolers (Akther et al., 2025). A review of 21 serious-game studies found the designs too weak to judge (Hornos-Arias et al., 2025).
 
 **Criteria**:
-- [ ] **Modelling**: The tool shows a worked example before asking for an answer
+- [ ] **Modeling**: The tool shows a worked example before asking for an answer
 - [ ] **Guided Practice**: Support is given during early attempts and reduced step by step
 - [ ] **Corrective Feedback**: Feedback explains the error and the next step, not only right or wrong
 - [ ] **Multiple Representations**: Concrete or virtual objects, pictures and symbols are linked
@@ -384,7 +390,7 @@ Digits can be transposed when numbers are stacked in columns. Transcoding was th
 - [ ] **Read-Back**: The tool can read a number back in words or speech, or echo it in chunked form
 - [ ] **Second Check**: Totals and transferred figures are verified by a second, independent calculation
 - [ ] **Row Tracking**: Row shading, a highlight or a reading guide keeps the eye on one row
-- [ ] **Labelled Values**: Each number keeps its label and unit when shown outside its table
+- [ ] **Labeled Values**: Each number keeps its label and unit when shown outside its table
 
 **Scoring**:
 - 0 points: Numbers must be retyped from columns; no check
@@ -408,7 +414,7 @@ Digits can be transposed when numbers are stacked in columns. Transcoding was th
 [1-2 sentence overview of findings; overall compliance percentage]
 
 ### Overall Accessibility Score
-[Composite score across up to 19 dimensions; 0-57 scale where 57 = excellent dyscalculia-friendliness. Dimensions marked N/A are left out and the total is scaled to the dimensions scored]
+[Points earned out of points possible, across up to 19 dimensions. The most possible is 57. Each dimension marked N/A lowers the points possible by 3. Example: 38 out of 45]
 
 ### Findings by Dimension
 

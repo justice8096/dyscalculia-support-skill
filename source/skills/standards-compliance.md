@@ -2,7 +2,11 @@
 
 > **Clinical Framing**: This skill uses a dual-framing approach. For IDEA/Section 504 legal compliance, dyscalculia is classified as a Specific Learning Disorder with impairment in mathematics (DSM-5-TR, coded F81.2 in ICD-10-CM; the retired ICD-9-CM code 315.1 still appears on older evaluations) or Developmental Learning Disorder with impairment in mathematics (ICD-11 6A03.2). However, the neuroscience evidence (Butterworth, Dehaene, Menon et al.) establishes dyscalculia as a **neurodevelopmental cognitive disorder** — a brain-based difference in numerical processing architecture centered on the intraparietal sulcus (IPS) and associated networks. This distinction matters: accommodations should compensate for a persistent cognitive processing difference, not merely scaffold a temporary learning gap.
 
-> **Evidence update (2026-12)**: Three points refine the framing above. (1) The deficit is multi-component: alongside quantity representation, children with math learning difficulty differ in how they monitor and adjust their own performance (Chang et al., 2026; Lasnick et al., 2026). (2) Fixed subtypes are not supported: a data-driven study of 1,015 children found groups that differed mainly in severity, with a fluid boundary that moved with the cutoff used (Kißler & Kuhn, 2025). Record severity and a functional profile; cutoffs are conventions. (3) Almost all evidence is about children, and the oldest sample cited in this skill stops at age 27. Adult and workplace guidance here is extrapolated and should be labelled as such.
+> **Evidence update (2026-12)**: Three points refine the framing above.
+>
+> 1. **Multi-component difference.** Alongside quantity representation, children with math learning difficulty differ in how they monitor and adjust their own performance (Chang et al., 2026; Lasnick et al., 2026).
+> 2. **No fixed subtypes.** A data-driven study of 1,015 children found groups that differed mainly in severity (Kißler & Kuhn, 2025). The boundary was fluid and moved with the cutoff used. Record severity and a functional profile. Cutoffs are conventions.
+> 3. **Thin adult evidence.** Almost all evidence is about children. The oldest sample cited in this skill stops at age 27. Adult and workplace guidance here is extrapolated. Label it as such.
 
 Standards compliance framework for dyscalculia identification, intervention, and accommodation across three jurisdictions:
 
@@ -401,7 +405,15 @@ In the one adult-leaning study cited here (ages 14 to 27; Hajdaraj et al., 2026)
 - Splitting expenses
 - Converting currency
 
-Budgeting and time management were rated least hard. Lead an adult or workplace accommodation request with the hardest tasks, then add the three number-handling supports: no recalled or retyped codes, selection by name, and copy with read-back for numbers in columns. Ask the person which tasks are hard for them; a study average is not a profile.
+Budgeting and time management were rated least hard.
+
+Lead an adult or workplace accommodation request with the hardest tasks. Then add the three number-handling supports:
+
+- No recalled or retyped codes
+- Selection by name
+- Copy with read-back for numbers in columns
+
+Ask the person which tasks are hard for them. A study average is not a profile.
 
 ## NCTM Standards
 
@@ -563,8 +575,8 @@ Use this checklist to audit instructional programs, tools, and services for dysc
 - [ ] No step requires recalling or retyping a numeric code; passkeys, a hardware key, a password manager, autofill or push approval are accepted (WCAG 2.2, 3.3.8 Accessible Authentication)
 - [ ] No selection depends on position alone; the picked item is confirmed by its name, and select by name or search is available
 - [ ] Numbers shown in columns can be copied instead of retyped, with read-back or a second, independent check
-- [ ] Any digital intervention tool contains explicit instruction (modelling, guided practice, corrective feedback), not play alone (Akther et al., 2025)
-- [ ] Findings from the first three checks are labelled practice-based: they rest on an adult user's reported profile and supporting studies, not on a trial
+- [ ] Any digital intervention tool contains explicit instruction (modeling, guided practice, corrective feedback), not play alone (Akther et al., 2025)
+- [ ] Findings from the first three checks are labeled practice-based: they rest on an adult user's reported profile and supporting studies, not on a trial
 
 ### French Compliance Audit Checklist (Locale: fr)
 

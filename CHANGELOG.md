@@ -31,8 +31,8 @@ First dyscalculia-specific research refresh.
 - Adult and Workplace Evidence Note in standards-compliance, leading with the everyday tasks rated hardest.
 
 ### Added `[structural]`
-- content-accessibility-check: four digital dimensions, 16 to 19 (explicit instruction in digital tools; numeric codes and sequences, aligned to WCAG 2.2 3.3.8; selection by name; numbers in columns). The scale is now 0 to 57 with N/A scaling.
-- dyscalculia-audit and the standards-compliance checklist apply the same four checks. Three of them are labelled practice-based.
+- content-accessibility-check: four digital dimensions, 16 to 19 (explicit instruction in digital tools; numeric codes and sequences, aligned to WCAG 2.2 3.3.8; selection by name; numbers in columns). The most possible is now 57 points. Dimensions marked N/A are left out, and the score is reported as points earned out of points possible.
+- dyscalculia-audit and the standards-compliance checklist apply the same four checks. Three of them are labeled practice-based.
 
 ## [1.4.4] - 2026-12-07
 
