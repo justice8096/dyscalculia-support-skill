@@ -907,6 +907,12 @@ function parseFmFields(fm: string): Record<string, string> {
   return out;
 }
 
+// A description can hold a colon followed by a space, which a strict YAML
+// parser reads as a nested mapping. A double-quoted value is always one string.
+function yamlQuote(value: string): string {
+  return JSON.stringify(value);
+}
+
 function renderFm(fields: Record<string, string>, order: string[]): string {
   const lines = ["---"];
   for (const k of order) {
@@ -925,7 +931,7 @@ function syncRootCanonical(manifest: Manifest): void {
     const existing = existsSync(rootPath) ? readMarkdown(rootPath) : "";
     const { fm } = parseRootFrontmatter(existing);
     const fields = fm ? parseFmFields(fm) : {};
-    fields.description = cmd.description;
+    fields.description = yamlQuote(cmd.description);
     const order = ["description", "argument-hint", "allowed-tools"];
     const newFm = renderFm(fields, order);
     const newContent = newFm + "\n" + srcBody.replace(/^\n+/, "");
@@ -941,7 +947,7 @@ function syncRootCanonical(manifest: Manifest): void {
     const { fm } = parseRootFrontmatter(existing);
     const fields = fm ? parseFmFields(fm) : {};
     fields.name = skill.id;
-    fields.description = skill.description;
+    fields.description = yamlQuote(skill.description);
     const order = ["name", "description"];
     const newFm = renderFm(fields, order);
     ensureDir(dirname(rootPath));

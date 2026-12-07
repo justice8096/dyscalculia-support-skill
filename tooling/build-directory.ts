@@ -350,6 +350,8 @@ function gate(dir: string, expectVersion: string | null): string[] {
           add(file, "front matter has no description");
         } else if (desc[1].trim().startsWith("[") || (desc[1].trim() === "" && /^description:[ \t]*\r?\n[ \t]*- /m.test(front[1]))) {
           add(file, "front matter description is a list, it must be one text value");
+        } else if (!/^["']/.test(desc[1].trim()) && /: |:$| #/.test(desc[1])) {
+          add(file, "front matter description has a colon or a hash and is not quoted, a strict YAML parser rejects it");
         }
       }
     }

@@ -94,6 +94,18 @@ Grounded in:
 - **Kosc's 6 Subtypes** — Verbal, practognostic, lexical, graphical, ideognostical, operational
 - **Evidence-based programs** — TouchMath, Number Worlds, Stern Structural Arithmetic, Singapore Math
 
+## Data and Privacy
+
+This plugin is a set of instructions for Claude. It has no server and it runs no code.
+
+- The plugin does not collect, store or send any data.
+- Claude reads and writes only the files you point it at. Student details in those files stay in your own files and in your Claude conversation.
+- Your Claude conversation is covered by Anthropic's privacy policy: https://www.anthropic.com/legal/privacy
+
+## Professional Review
+
+Everything this plugin produces is a draft. A qualified professional must review it before use: a special educator, a school psychologist, a clinician or a lawyer, as the document requires. The plugin does not diagnose dyscalculia. It is not medical or legal advice.
+
 ## Contributing
 
 Contributions welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.

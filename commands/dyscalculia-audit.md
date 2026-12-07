@@ -1,5 +1,5 @@
 ---
-description: Run a comprehensive compliance audit on a project/curriculum against NCTM, IDEA, and Section 504 standards (US, default) or Loi 2005-102 / PAP / PPS / session-2026 exam circulaires with the circulaire du 6 février 2023 calculatrice provision (France, --locale fr) or LOE/LOMLOE / ACNEAE / DEA / ACNS (Spain, --locale es, with optional --region for Comunidad Autónoma). Generates detailed report with specific remediation paths; FR/ES audits include US crosswalk.
+description: "Run a comprehensive compliance audit on a project/curriculum against NCTM, IDEA, and Section 504 standards (US, default) or Loi 2005-102 / PAP / PPS / session-2026 exam circulaires with the circulaire du 6 février 2023 calculatrice provision (France, --locale fr) or LOE/LOMLOE / ACNEAE / DEA / ACNS (Spain, --locale es, with optional --region for Comunidad Autónoma). Generates detailed report with specific remediation paths; FR/ES audits include US crosswalk."
 argument-hint: <project-name> [scope-description]
 allowed-tools: [Read, Glob, Grep, Write, Edit]
 ---

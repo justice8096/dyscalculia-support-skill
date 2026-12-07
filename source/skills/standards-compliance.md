@@ -503,7 +503,7 @@ Use this checklist to audit instructional programs, tools, and services for dysc
 - [ ] Math anxiety addressed through environmental and instructional supports
 - [ ] Pacing flexible based on mastery, not grade level
 - [ ] Evidence-based programs used (TouchMath, Number Worlds, Stern, Singapore Math adaptations, Strategic Math)
-- [ ] Data visualizations use bar charts instead of pie charts for comparisons (pie charts require angle/proportion estimation � a core dyscalculia deficit)
+- [ ] Data visualizations use bar charts instead of pie charts for comparisons (pie charts require angle/proportion estimation — a core dyscalculia deficit)
 - [ ] All charts include text summaries, direct data labels, and no 3D effects
 - [ ] Charts limited to 3-5 data series; linear representations (number lines, box plots) preferred over radial/circular
 - [ ] Numerical values accompanied by plain-language textual alternatives where possible (W3C COGA: "content usable without understanding math concepts")
