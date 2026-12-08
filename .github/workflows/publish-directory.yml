@@ -4,8 +4,14 @@ name: Publish directory edition
 # on the `directory` branch, one commit per release. The plugin directory
 # follows that branch, so it only ever scans the files the build lets through.
 #
-# Runs when a version tag is pushed (git tag v1.4.5 && git push --tags), or by
+# Runs when a version tag is pushed (git tag v1.5.0 && git push --tags), or by
 # hand from the Actions tab.
+#
+# Two jobs, so the token that can write to the repository never exists while
+# third-party packages are being installed:
+#   build   - read-only token, not kept on disk; installs the tooling, builds
+#             and gates the edition, hands it over as an artifact.
+#   publish - write token; installs nothing, only commits the artifact.
 
 on:
   push:
@@ -13,19 +19,19 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: publish-directory
   cancel-in-progress: false
 
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          persist-credentials: false
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -47,11 +53,37 @@ jobs:
             ./node_modules/.bin/tsx build-directory.ts
           fi
 
+      - name: Hand the build to the publish job
+        uses: actions/upload-artifact@v4
+        with:
+          name: directory-edition
+          path: dist/directory
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch the build
+        uses: actions/download-artifact@v4
+        with:
+          name: directory-edition
+          path: ${{ runner.temp }}/directory-edition
+
       - name: Commit the build to the directory branch
         run: |
           set -euo pipefail
-          OUT="$GITHUB_WORKSPACE/dist/directory"
+          OUT="$RUNNER_TEMP/directory-edition"
           WORK="$RUNNER_TEMP/directory-branch"
+          test -f "$OUT/.claude-plugin/plugin.json"
           VERSION="$(node -p "require('$OUT/.claude-plugin/plugin.json').version")"
 
           git config user.name "github-actions[bot]"
